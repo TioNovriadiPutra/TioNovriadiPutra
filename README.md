@@ -46,7 +46,7 @@ Pastel colors and a pixel mascot set the mood. Tiny Planner is where I'm current
 
 Still a work in progress: the app is a frontend prototype with local sample data. Backend integration, partner sync, saved reminders, and notification delivery are planned.
 
-[Take a look at Alongio →](https://github.com/TioNovriadiPutra/alongio-app)
+[Take a look at Alongio →](https://github.com/TioNovriadiPutra/alongio)
 
 ## Things I'll happily spend extra time on
 
